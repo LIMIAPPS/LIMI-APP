@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LIMI - Beranda</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-body" data-page="beranda" data-topbar="dashboard">
+  <div class="app-shell">
+    <div id="sidebar-mount"></div>
+
+    <div class="app-main">
+      <div id="topbar-mount"></div>
+
+      <div class="app-content">
+        <div class="welcome-banner">
+          <h2>Selamat Datang di LIMI</h2>
+          <p>Layanan Integrasi Manajemen Informasi Arsip Digital</p>
+        </div>
+
+        <div class="stat-grid" id="statGrid">
+          <!-- diisi oleh beranda.js -->
+        </div>
+
+        <div class="panel">
+          <h3>Jumlah Arsip per Kategori</h3>
+          <div id="barChart"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="layout.js"></script>
+  <script src="beranda.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LIMI - Daftar</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 class="brand">LIMI</h1>
+    <p class="subtitle">Buat Akun Baru</p>
+
+    <form id="registerForm">
+      <div class="field">
+        <label for="namaLengkap">Nama Lengkap</label>
+        <input type="text" id="namaLengkap" placeholder="Masukkan nama lengkap" required />
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Masukkan email" required />
+      </div>
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Masukkan username" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Masukkan password" required />
+      </div>
+
+      <p id="registerMessage" class="message"></p>
+
+      <button type="submit" class="btn-primary" id="registerBtn">DAFTAR</button>
+    </form>
+
+    <div class="links">
+      <a href="index.html" class="link-blue">Sudah punya akun? Login di sini</a>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

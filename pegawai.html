@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LIMI - Data Pegawai</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-body" data-page="pegawai" data-topbar="pegawai">
+  <div class="app-shell">
+    <div id="sidebar-mount"></div>
+
+    <div class="app-main">
+      <div id="topbar-mount"></div>
+
+      <div class="app-content">
+        <div class="toolbar">
+          <input type="text" class="search-input" id="searchInput" placeholder="Cari pegawai..." />
+          <button type="button" class="btn-add" id="openAddModalBtn">+ Tambah</button>
+        </div>
+
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>NIP</th>
+                <th>Nama</th>
+                <th>Tanggal Lahir</th>
+                <th>Jabatan</th>
+                <th>Hapus</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody">
+              <tr class="empty-row"><td colspan="5">Memuat data...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalMount"></div>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="layout.js"></script>
+  <script src="pegawai.js"></script>
+</body>
+</html>

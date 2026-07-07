@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LIMI - Pengaturan</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-body" data-page="pengaturan" data-topbar="Pengaturan">
+  <div class="app-shell">
+    <div id="sidebar-mount"></div>
+
+    <div class="app-main">
+      <div id="topbar-mount"></div>
+
+      <div class="app-content">
+        <div class="panel" style="max-width:420px;">
+          <h3>⚙️ PENGATURAN SISTEM</h3>
+          <form id="settingsForm">
+            <div class="field">
+              <label>Nama Sekolah</label>
+              <input type="text" id="fNamaSekolah" required />
+            </div>
+            <div class="field">
+              <label>Bahasa</label>
+              <select id="fBahasa">
+                <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+                <option value="English">English</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-primary" id="saveSettingsBtn">SIMPAN</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="layout.js"></script>
+  <script src="pengaturan.js"></script>
+</body>
+</html>
